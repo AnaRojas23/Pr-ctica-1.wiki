@@ -1,1 +1,2 @@
-[Práctica de ingenería I_compressed.pdf](https://github.com/AnaRojas23/Pr-ctica-1/files/15004163/Practica.de.ingeneria.I_compressed.pdf)
+
+[Práctica de ingenería I (1)_compressed.pdf](https://github.com/AnaRojas23/Pr-ctica-1/files/15004179/Practica.de.ingeneria.I.1._compressed.pdf)
